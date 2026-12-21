@@ -1,2 +1,2 @@
 ERONVEX
-Offizielle Support- und Datenschutzseite von HANDWERK DIGITAL.
+Offizielle Support- und Datenschutzseite von ERONVEX.
