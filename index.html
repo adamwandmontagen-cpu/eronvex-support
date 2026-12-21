@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ERONVEX – Professionelle Unternehmenssoftware für Handwerksbetriebe und Selbstständige. Support und Datenschutz.">
+<meta name="description" content="ERONVEX – Professionelle Unternehmenssoftware für Handwerksbetriebe und Selbstständige.">
 <title>ERONVEX – Business Software</title>
 
 <style>
@@ -32,23 +32,18 @@ body {
 }
 
 header {
-    padding: 70px 20px;
+    padding: 20px;
     text-align: center;
-    background: #080808;
+    background: #000000;
     border-bottom: 1px solid var(--gold);
 }
 
-.brand {
-    color: var(--gold);
-    font-size: clamp(32px, 7vw, 58px);
-    font-weight: bold;
-    letter-spacing: 8px;
-}
-
-.tagline {
-    color: var(--gold);
-    letter-spacing: 4px;
-    font-size: 13px;
+.logo {
+    display: block;
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
 }
 
 nav {
@@ -101,6 +96,10 @@ a {
     font-weight: bold;
 }
 
+.button:hover {
+    background: #e8c984;
+}
+
 footer {
     padding: 30px;
     text-align: center;
@@ -113,8 +112,12 @@ footer {
         padding: 20px;
     }
 
-    .brand {
-        letter-spacing: 5px;
+    .logo {
+        width: 260px;
+    }
+
+    header {
+        padding: 15px;
     }
 }
 </style>
@@ -123,9 +126,9 @@ footer {
 <body>
 
 <header>
-    <img src="Eronvex%20logo.PNG"
-         alt="ERONVEX Business Software"
-         style="width: 350px; max-width: 90%; height: auto;">
+    <img class="logo"
+         src="./Eronvex%20logo.PNG"
+         alt="ERONVEX Business Software">
 </header>
 
 <nav>
@@ -141,7 +144,9 @@ footer {
 
     <h1>ERONVEX Business Manager PRO</h1>
 
-    <p>Professionelle Unternehmenssoftware für Handwerksbetriebe und Selbstständige.</p>
+    <p>
+        Professionelle Unternehmenssoftware für Handwerksbetriebe und Selbstständige.
+    </p>
 
     <ul>
         <li>Kundenverwaltung</li>
